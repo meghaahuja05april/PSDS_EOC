@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result">
+    <sys_decision_multi_result action="INSERT_OR_UPDATE">
+        <decision_table display_value="Get Activation level">0b208244934d8710ce3abc1a6aba1045</decision_table>
+        <label>Activation level: Level 3 (High)</label>
+        <result_elements/>
+        <sys_class_name>sys_decision_multi_result</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-19 15:41:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>d2a10e84934d8710ce3abc1a6aba1022</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Activation level: Level 3 (High)</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_decision_multi_result_d2a10e84934d8710ce3abc1a6aba1022</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-19 15:41:35</sys_updated_on>
+    </sys_decision_multi_result>
+    <sys_variable_value action="delete_multiple" query="document_key=d2a10e84934d8710ce3abc1a6aba1022"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_decision_multi_result</document>
+        <document_key>d2a10e84934d8710ce3abc1a6aba1022</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-19 15:41:35</sys_created_on>
+        <sys_id>96a10e84934d8710ce3abc1a6aba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-19 15:41:35</sys_updated_on>
+        <value>4</value>
+        <variable display_value="Activation level">4aa10a84934d8710ce3abc1a6aba10e2</variable>
+    </sys_variable_value>
+</record_update>

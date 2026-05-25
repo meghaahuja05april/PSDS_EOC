@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_producer">
+    <sc_cat_item_producer action="INSERT_OR_UPDATE">
+        <access_type>restricted</access_type>
+        <active>true</active>
+        <allow_edit>false</allow_edit>
+        <availability>on_desktop</availability>
+        <billable>false</billable>
+        <can_cancel>false</can_cancel>
+        <category display_value="Constituent Services">f4a76809776b41109b1abfa64b5a99c0</category>
+        <cc_render_type/>
+        <checked_out/>
+        <cost>0</cost>
+        <custom_cart/>
+        <delivery_plan/>
+        <delivery_plan_script/>
+        <delivery_time>1970-01-03 00:00:00</delivery_time>
+        <description/>
+        <display_price_property>non_zero</display_price_property>
+        <entitlement_script/>
+        <flow_designer_flow/>
+        <fulfillment_automation_level>unspecified</fulfillment_automation_level>
+        <group/>
+        <hide_sp>false</hide_sp>
+        <icon/>
+        <ignore_price>true</ignore_price>
+        <image/>
+        <location/>
+        <make_item_non_conversational>false</make_item_non_conversational>
+        <mandatory_attachment>false</mandatory_attachment>
+        <meta/>
+        <mobile_hide_price>false</mobile_hide_price>
+        <mobile_picture/>
+        <mobile_picture_type>use_desktop_picture</mobile_picture_type>
+        <model/>
+        <name>No part of building cold</name>
+        <no_attachment_v2>false</no_attachment_v2>
+        <no_cart>false</no_cart>
+        <no_cart_v2>false</no_cart_v2>
+        <no_delivery_time_v2>false</no_delivery_time_v2>
+        <no_order>false</no_order>
+        <no_order_now>false</no_order_now>
+        <no_proceed_checkout>false</no_proceed_checkout>
+        <no_quantity>false</no_quantity>
+        <no_quantity_v2>false</no_quantity_v2>
+        <no_save_as_draft>false</no_save_as_draft>
+        <no_search>false</no_search>
+        <no_wishlist_v2>false</no_wishlist_v2>
+        <omit_price>false</omit_price>
+        <order>0</order>
+        <ordered_item_link/>
+        <owner display_value="Harshini Jasti">d8f21b2fc38f7690e4e0b90ad00131a8</owner>
+        <picture/>
+        <post_insert_script/>
+        <preview>JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_view.do?v=1&amp;sysparm_id=3f438f0fc3c487109d4cf7af050131bc&amp;sysparm_preview=true", "summary");</preview>
+        <price>0</price>
+        <published_ref/>
+        <recurring_frequency/>
+        <redirect_url>generated_record</redirect_url>
+        <request_method/>
+        <roles/>
+        <save_options/>
+        <save_script/>
+        <sc_catalogs>39309be90ca14110f87754fcb42a79a1,c3f1cb8bc3c487109d4cf7af0501313f</sc_catalogs>
+        <sc_ic_item_staging/>
+        <sc_ic_version/>
+        <sc_template/>
+        <script/>
+        <short_description/>
+        <show_variable_help_on_load>false</show_variable_help_on_load>
+        <start_closed>false</start_closed>
+        <state/>
+        <sys_class_name>sc_cat_item_producer</sys_class_name>
+        <sys_created_by>harshini.jasti@nagarro.com</sys_created_by>
+        <sys_created_on>2026-04-09 11:08:29</sys_created_on>
+        <sys_id>3f438f0fc3c487109d4cf7af050131bc</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>No part of building cold</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sc_cat_item_producer_3f438f0fc3c487109d4cf7af050131bc</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-15 13:10:52</sys_updated_on>
+        <table_name>x_nycd3_eoc_psds_eoc_service_case</table_name>
+        <taxonomy_topic/>
+        <template/>
+        <template_manager_roles/>
+        <type>item</type>
+        <u_catalog_item_description/>
+        <u_iscustomform>false</u_iscustomform>
+        <u_personas/>
+        <u_portal_access_control/>
+        <u_request_type/>
+        <u_specifics_name/>
+        <u_technology_app/>
+        <u_technology_app_required>false</u_technology_app_required>
+        <u_technology_type/>
+        <u_technology_type_required>false</u_technology_type_required>
+        <u_visible_in_customer_portal>false</u_visible_in_customer_portal>
+        <u_visible_to_externals>false</u_visible_to_externals>
+        <u_visible_to_school_staff>false</u_visible_to_school_staff>
+        <u_visible_to_support_staff>false</u_visible_to_support_staff>
+        <use_sc_layout>true</use_sc_layout>
+        <vendor/>
+        <version>17</version>
+        <view/>
+        <visible_bundle>true</visible_bundle>
+        <visible_guide>true</visible_guide>
+        <visible_standalone>true</visible_standalone>
+        <workflow/>
+    </sc_cat_item_producer>
+    <sys_translated_text action="delete_multiple" query="documentkey=3f438f0fc3c487109d4cf7af050131bc"/>
+    <fx_price action="delete_multiple" query="id=3f438f0fc3c487109d4cf7af050131bc"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>price</field>
+        <id>3f438f0fc3c487109d4cf7af050131bc</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>harshini.jasti@nagarro.com</sys_created_by>
+        <sys_created_on>2026-04-09 11:08:30</sys_created_on>
+        <sys_id>4093074fc3c487109d4cf7af05013101</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>harshini.jasti@nagarro.com</sys_updated_by>
+        <sys_updated_on>2026-04-09 11:08:30</sys_updated_on>
+        <table>sc_cat_item_producer</table>
+        <type>calculated</type>
+    </fx_price>
+</record_update>

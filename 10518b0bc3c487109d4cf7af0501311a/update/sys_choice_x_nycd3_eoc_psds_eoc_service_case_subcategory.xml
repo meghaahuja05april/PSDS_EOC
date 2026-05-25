@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="subcategory" table="x_nycd3_eoc_psds_eoc_service_case" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>subcategory</element>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-19 15:45:48</sys_created_on>
+            <sys_id>80a24ac4934d8710ce3abc1a6aba10cd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>subcategory</sys_name>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_choice_x_nycd3_eoc_psds_eoc_service_case_subcategory</sys_update_name>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-19 15:45:48</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>3</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Some relocation (to another school) necessary</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-19 15:46:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>90a2cec4934d8710ce3abc1a6aba1031</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-19 15:46:12</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>10</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>3</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Some damaged rooms</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-19 15:46:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dcb20208934d8710ce3abc1a6aba1069</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-19 15:46:28</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>11</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>3</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Evacuation, no building damage, including false alarms</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-19 15:46:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ccc28208934d8710ce3abc1a6aba1008</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-19 15:47:04</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>12</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>4</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Some operational impact, no relocation</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-21 09:57:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2c064720c34d8b109d4cf7af0501314d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-21 09:57:27</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>5</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>4</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Minor flooding with minimal or no impact to operations</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-21 09:58:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8a460f20c34d8b109d4cf7af0501310b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-21 09:58:21</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>6</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>4</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Building unusable due to flooding</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-21 10:01:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>aef68b60c34d8b109d4cf7af05013185</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-21 10:01:24</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>8</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>3</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Building unusable due to fire</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-19 15:45:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>75928ec4934d8710ce3abc1a6aba1082</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-19 15:45:55</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>9</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>4</dependent_value>
+            <element>subcategory</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Extensive flooding or requires brief relocation</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-21 11:43:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>be3edfecc38d8b109d4cf7af05013123</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-21 11:44:04</sys_updated_on>
+            <u_department/>
+            <u_role/>
+            <value>9</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
