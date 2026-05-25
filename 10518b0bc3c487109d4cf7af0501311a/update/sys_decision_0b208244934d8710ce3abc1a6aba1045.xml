@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision">
+    <sys_decision action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <answer_table>sys_decision_multi_result</answer_table>
+        <answer_type>reference</answer_type>
+        <delta/>
+        <description/>
+        <enable_publishing>true</enable_publishing>
+        <label/>
+        <name>Get Activation level</name>
+        <reference_qualifier/>
+        <status>published</status>
+        <sys_class_name>sys_decision</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-19 15:35:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0b208244934d8710ce3abc1a6aba1045</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Get Activation level</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_decision_0b208244934d8710ce3abc1a6aba1045</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-19 15:41:48</sys_updated_on>
+    </sys_decision>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent/>
+        <macroponent_config/>
+        <screen display_value="Knowledge Category Picker Modal Default">30ff772483e407908fca53ffeeaad341</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-04-26 17:38:55</sys_created_on>
+        <sys_id>38ff772483e407908fca53ffeeaad347</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_38ff772483e407908fca53ffeeaad347</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-04-26 17:38:55</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

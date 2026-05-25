@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item">
+    <io_set_item action="INSERT_OR_UPDATE">
+        <order>300</order>
+        <sc_cat_item display_value="No part of building cold">3f438f0fc3c487109d4cf7af050131bc</sc_cat_item>
+        <sys_class_name>io_set_item</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-14 13:16:47</sys_created_on>
+        <sys_id>c4e0593093d403107a30ba0e1dba10f2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Recipients.No part of building cold</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>io_set_item_c4e0593093d403107a30ba0e1dba10f2</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-14 13:17:01</sys_updated_on>
+        <variable_set display_value="Recipients">e0ef4dbc939403107a30ba0e1dba1013</variable_set>
+    </io_set_item>
+</record_update>

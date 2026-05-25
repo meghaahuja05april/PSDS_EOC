@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_subcategory" label="Subcategory" language="en" table="var__m_sys_decision_input_0b208244934d8710ce3abc1a6aba1045">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_subcategory</element>
+            <help/>
+            <hint/>
+            <label>Subcategory</label>
+            <language>en</language>
+            <name>var__m_sys_decision_input_0b208244934d8710ce3abc1a6aba1045</name>
+            <plural>Subcategory</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-19 15:36:27</sys_created_on>
+            <sys_id>d3700a44934d8710ce3abc1a6aba10b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Subcategory</sys_name>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_decision_input_0b208244934d8710ce3abc1a6aba1045_u_subcategory_en</sys_update_name>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-19 15:36:27</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

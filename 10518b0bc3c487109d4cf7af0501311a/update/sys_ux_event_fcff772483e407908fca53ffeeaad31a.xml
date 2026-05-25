@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_event">
+    <sys_ux_event action="INSERT_OR_UPDATE">
+        <description>Relay event for toggling "Knowledge Category Picker Modal"</description>
+        <event_name>MODAL_SELECTED_RELAY_ecff372483e407908fca53ffeeaad3f2</event_name>
+        <explicit_api_name/>
+        <interfaces/>
+        <label>Toggle Modal Relay (Knowledge Category Picker Modal)</label>
+        <props>[
+    {
+        "fieldType": "string",
+        "interfaceApiName": "global.modal",
+        "label": "Modal",
+        "name": "modalId"
+    },
+    {
+        "fieldType": "boolean",
+        "interfaceApiName": null,
+        "label": "Show Modal",
+        "name": "showModal"
+    },
+    {
+        "fieldType": "json",
+        "interfaceApiName": null,
+        "label": "Modal display options",
+        "name": "displayOptions"
+    }
+]</props>
+        <required_translations>[ {
+  "message" : "Modal",
+  "comment" : ""
+}, {
+  "message" : "Modal display options",
+  "comment" : ""
+}, {
+  "message" : "Show Modal",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <sys_class_name>sys_ux_event</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-04-26 17:38:54</sys_created_on>
+        <sys_id>fcff772483e407908fca53ffeeaad31a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Toggle Modal Relay (Knowledge Category Picker Modal)</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_ux_event_fcff772483e407908fca53ffeeaad31a</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-04-26 17:38:54</sys_updated_on>
+    </sys_ux_event>
+</record_update>

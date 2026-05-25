@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_playbook_experience_action_assignment_map">
+    <sys_playbook_experience_action_assignment_map action="INSERT_OR_UPDATE">
+        <activity_definition display_value="User Form - EOC PSDS">1c7134aac33487543a00b95115013119</activity_definition>
+        <declarative_action_assignment display_value="save_and_complete_activity">b1e13caac33487543a00b95115013172</declarative_action_assignment>
+        <display_order/>
+        <playbook_experience display_value="EOC Playbook Experience">10e5f3f7c3508b903a00b951150131e8</playbook_experience>
+        <sys_class_name>sys_playbook_experience_action_assignment_map</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-14 18:03:29</sys_created_on>
+        <sys_id>9b81f4aac33487543a00b95115013116</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_playbook_experience_action_assignment_map_9b81f4aac33487543a00b95115013116</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-14 18:03:29</sys_updated_on>
+    </sys_playbook_experience_action_assignment_map>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application/>
+        <code>playbook_2f363b4993d0831099f6bdcdfaba10cc</code>
+        <commented_message/>
+        <key>Description</key>
+        <language>en</language>
+        <message>Description</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-01 10:03:03</sys_created_on>
+        <sys_id>bb87801693e8cf50ce3abc1a6aba10d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Description</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_ui_message_bb87801693e8cf50ce3abc1a6aba10d2</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-01 10:03:03</sys_updated_on>
+    </sys_ui_message>
+</record_update>

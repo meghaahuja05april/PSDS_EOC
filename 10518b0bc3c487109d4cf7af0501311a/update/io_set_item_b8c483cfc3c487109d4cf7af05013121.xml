@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item">
+    <io_set_item action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <sc_cat_item display_value="No part of building cold">3f438f0fc3c487109d4cf7af050131bc</sc_cat_item>
+        <sys_class_name>io_set_item</sys_class_name>
+        <sys_created_by>harshini.jasti@nagarro.com</sys_created_by>
+        <sys_created_on>2026-04-09 11:14:23</sys_created_on>
+        <sys_id>b8c483cfc3c487109d4cf7af05013121</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reporter Information EOC.No part of building cold</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>io_set_item_b8c483cfc3c487109d4cf7af05013121</sys_update_name>
+        <sys_updated_by>harshini.jasti@nagarro.com</sys_updated_by>
+        <sys_updated_on>2026-04-09 11:14:23</sys_updated_on>
+        <variable_set display_value="Reporter Information">6bc4c3cfc3c487109d4cf7af05013193</variable_set>
+    </io_set_item>
+</record_update>

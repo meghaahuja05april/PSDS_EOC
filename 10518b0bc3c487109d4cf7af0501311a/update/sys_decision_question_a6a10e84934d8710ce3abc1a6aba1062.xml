@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_question">
+    <sys_decision_question action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer/>
+        <condition/>
+        <decision_table display_value="Get Activation level">0b208244934d8710ce3abc1a6aba1045</decision_table>
+        <default_answer>true</default_answer>
+        <input_table>var__m_sys_decision_input_0b208244934d8710ce3abc1a6aba1045</input_table>
+        <label>Get Activation level default result</label>
+        <marked_for_deletion>false</marked_for_deletion>
+        <order>100</order>
+        <sys_class_name>sys_decision_question</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-19 15:41:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a6a10e84934d8710ce3abc1a6aba1062</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Get Activation level default result</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_decision_question_a6a10e84934d8710ce3abc1a6aba1062</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-19 15:41:37</sys_updated_on>
+    </sys_decision_question>
+</record_update>

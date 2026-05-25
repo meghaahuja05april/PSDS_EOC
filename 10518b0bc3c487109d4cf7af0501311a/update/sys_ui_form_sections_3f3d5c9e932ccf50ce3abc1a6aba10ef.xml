@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="3f3d5c9e932ccf50ce3abc1a6aba10ef" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-01 11:37:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>804d5c9e932ccf50ce3abc1a6aba10f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="EOC_Record_Generator_UI_View" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="6b39cf8a93248f907a30ba0e1dba103b">3f3d5c9e932ccf50ce3abc1a6aba10ef</sys_ui_form>
+            <sys_ui_section caption="x_nycd3_eoc_psds_eoc_service_case" display_value="x_nycd3_eoc_psds_eoc_service_case" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="6b39cf8a93248f907a30ba0e1dba103b">2339cf8a93248f907a30ba0e1dba1043</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-01 11:37:48</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-01 11:37:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3f3d5c9e932ccf50ce3abc1a6aba10ef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>6b39cf8a93248f907a30ba0e1dba103b</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_ui_form_sections_3f3d5c9e932ccf50ce3abc1a6aba10ef</sys_update_name>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-01 11:37:48</sys_updated_on>
+            <sys_user/>
+            <view display_value="EOC_Record_Generator_UI_View" name="EOC_Record_Generator_UI_View">6b39cf8a93248f907a30ba0e1dba103b</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

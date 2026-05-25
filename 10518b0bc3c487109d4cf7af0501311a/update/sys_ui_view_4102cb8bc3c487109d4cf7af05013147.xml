@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>catalog_eoc_psds_catalog</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>harshini.jasti@nagarro.com</sys_created_by>
+        <sys_created_on>2026-04-09 11:01:44</sys_created_on>
+        <sys_id>4102cb8bc3c487109d4cf7af05013147</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EOC PSDS Catalog View</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_ui_view_4102cb8bc3c487109d4cf7af05013147</sys_update_name>
+        <sys_updated_by>harshini.jasti@nagarro.com</sys_updated_by>
+        <sys_updated_on>2026-04-09 11:01:44</sys_updated_on>
+        <title>EOC PSDS Catalog View</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

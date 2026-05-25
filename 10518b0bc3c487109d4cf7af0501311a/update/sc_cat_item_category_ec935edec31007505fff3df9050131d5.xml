@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="No part of building cold">3f438f0fc3c487109d4cf7af050131bc</sc_cat_item>
+        <sc_category display_value="Constituent Services">f4a76809776b41109b1abfa64b5a99c0</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-19 09:59:04</sys_created_on>
+        <sys_id>ec935edec31007505fff3df9050131d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Constituent Services.No part of building cold</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sc_cat_item_category_ec935edec31007505fff3df9050131d5</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-19 09:59:04</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

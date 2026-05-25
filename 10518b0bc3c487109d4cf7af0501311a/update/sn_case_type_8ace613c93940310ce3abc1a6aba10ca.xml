@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_case_type">
+    <sn_case_type action="INSERT_OR_UPDATE">
+        <case_type_table>x_nycd3_eoc_psds_eoc_service_case</case_type_table>
+        <category>4</category>
+        <internal_name>x_nycd3_eoc_psds.x_nycd3_eoc_psds_eoc_service_case</internal_name>
+        <short_description/>
+        <subtype/>
+        <sys_class_name>sn_case_type</sys_class_name>
+        <sys_created_by>VSikka</sys_created_by>
+        <sys_created_on>2026-04-14 15:27:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>8ace613c93940310ce3abc1a6aba10ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sn_case_type_8ace613c93940310ce3abc1a6aba10ca</sys_update_name>
+        <sys_updated_by>VSikka</sys_updated_by>
+        <sys_updated_on>2026-04-14 15:27:37</sys_updated_on>
+    </sn_case_type>
+</record_update>

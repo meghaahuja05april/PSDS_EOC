@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Self-Service">08771d0cc0a8016401f604303b94b999</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title>Create EOC ticket</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query>com.glideapp.servicecatalog_cat_item_guide_view.do?v=1&amp;sysparm_initial=true&amp;sysparm_guide=a7758703c30887109d4cf7af0501317c</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_nycd3_eoc_psds.admin,x_nycd3_eoc_psds.user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>harshini.jasti@nagarro.com</sys_created_by>
+        <sys_created_on>2026-04-09 11:22:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>60868f43c30887109d4cf7af050131d0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Create EOC ticket PSDS</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_app_module_60868f43c30887109d4cf7af050131d0</sys_update_name>
+        <sys_updated_by>harshini.jasti@nagarro.com</sys_updated_by>
+        <sys_updated_on>2026-04-09 11:36:45</sys_updated_on>
+        <timeline_page/>
+        <title>Create EOC ticket PSDS</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

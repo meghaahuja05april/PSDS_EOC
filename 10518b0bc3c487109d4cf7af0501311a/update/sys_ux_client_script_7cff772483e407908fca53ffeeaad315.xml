@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Knowledge Category Picker Modal Default">ecff372483e407908fca53ffeeaad3f2</macroponent>
+        <name>Set Category Picker Parameters</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[function handler({
+    api,
+    event,
+    imports
+}) {
+    const isEmpty = (value) => {
+        return (
+            value == null || (typeof value === 'object' && Object.keys(value).length === 0) || (typeof value === 'string' && value.trim().length === 0)
+        );
+    };
+
+    var changes = JSON.parse(api.context.props.serializedChanges);
+    var sysId = api.context.props.sysId;
+    var value = api.context.props.value;
+    var encodedRecord = api.context.props.encodedRecord;
+    var hasValue = true;
+
+    if (isEmpty(value)) {
+        hasValue = false;
+        value = '';
+    }
+
+    api.setState('hasValue', hasValue);
+    api.setState('value', value);
+    api.setState('sysId', '-1');
+
+    if (changes.hasOwnProperty('kb_knowledge_base') && !isEmpty(changes.kb_knowledge_base)) {
+        api.setState('parentId', changes.kb_knowledge_base);
+    } else if (!isEmpty(sysId) && sysId.length == 32) {
+        api.setState('sysId', sysId);
+    } else if (!isEmpty(encodedRecord)) {
+        api.setState('encodedRecord', encodedRecord);
+    }
+}]]></script>
+        <script_api_version>1.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-04-26 17:38:54</sys_created_on>
+        <sys_id>7cff772483e407908fca53ffeeaad315</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Set Category Picker Parameters</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_ux_client_script_7cff772483e407908fca53ffeeaad315</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-04-26 17:38:54</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>
