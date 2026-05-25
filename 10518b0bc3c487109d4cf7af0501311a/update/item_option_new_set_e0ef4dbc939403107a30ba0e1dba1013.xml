@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>true</display_title>
+        <internal_name>recipients</internal_name>
+        <layout>normal</layout>
+        <name/>
+        <order>100</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-14 13:12:36</sys_created_on>
+        <sys_id>e0ef4dbc939403107a30ba0e1dba1013</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Recipients</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>item_option_new_set_e0ef4dbc939403107a30ba0e1dba1013</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-04-14 13:14:55</sys_updated_on>
+        <title>Recipients</title>
+        <type>one_to_one</type>
+        <version>1</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>

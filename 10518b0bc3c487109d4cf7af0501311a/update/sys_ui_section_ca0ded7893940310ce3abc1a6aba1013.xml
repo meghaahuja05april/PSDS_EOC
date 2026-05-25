@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Contributors" section_id="ca0ded7893940310ce3abc1a6aba1013" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3" view="workspace">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contributor_users</element>
+            <position>0</position>
+            <sys_created_by>VSikka</sys_created_by>
+            <sys_created_on>2026-04-14 15:19:48</sys_created_on>
+            <sys_id>ca0ded7893940310ce3abc1a6aba1016</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Contributors" display_value="Contributors" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="5e1e28271b242010179297da234bcb81">ca0ded7893940310ce3abc1a6aba1013</sys_ui_section>
+            <sys_updated_by>VSikka</sys_updated_by>
+            <sys_updated_on>2026-04-14 15:19:48</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contributor_groups</element>
+            <position>1</position>
+            <sys_created_by>VSikka</sys_created_by>
+            <sys_created_on>2026-04-14 15:19:48</sys_created_on>
+            <sys_id>8e0ded7893940310ce3abc1a6aba1017</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Contributors" display_value="Contributors" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="5e1e28271b242010179297da234bcb81">ca0ded7893940310ce3abc1a6aba1013</sys_ui_section>
+            <sys_updated_by>VSikka</sys_updated_by>
+            <sys_updated_on>2026-04-14 15:19:48</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Contributors</caption>
+            <header>false</header>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>VSikka</sys_created_by>
+            <sys_created_on>2026-04-14 15:19:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ca0ded7893940310ce3abc1a6aba1013</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_ui_section_ca0ded7893940310ce3abc1a6aba1013</sys_update_name>
+            <sys_updated_by>VSikka</sys_updated_by>
+            <sys_updated_on>2026-04-14 15:19:48</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace" name="workspace">5e1e28271b242010179297da234bcb81</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

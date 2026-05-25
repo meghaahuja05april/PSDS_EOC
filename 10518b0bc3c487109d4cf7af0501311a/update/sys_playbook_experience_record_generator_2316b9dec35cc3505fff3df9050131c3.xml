@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_playbook_experience_record_generator">
+    <sys_playbook_experience_record_generator action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <create_record_activity_name>Create New EOC Case</create_record_activity_name>
+        <create_record_form_view display_value="EOC_Record_Generator_UI_View" name="EOC_Record_Generator_UI_View">6b39cf8a93248f907a30ba0e1dba103b</create_record_form_view>
+        <order>0</order>
+        <process_definition display_value="EOC Playbook">2f363b4993d0831099f6bdcdfaba10cc</process_definition>
+        <sys_class_name>sys_playbook_experience_record_generator</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-19 07:51:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>2316b9dec35cc3505fff3df9050131c3</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sys_playbook_experience_record_generator_2316b9dec35cc3505fff3df9050131c3</sys_update_name>
+        <sys_updated_by>VSikka</sys_updated_by>
+        <sys_updated_on>2026-05-01 05:45:11</sys_updated_on>
+        <table>x_nycd3_eoc_psds_eoc_service_case</table>
+        <template_fields/>
+    </sys_playbook_experience_record_generator>
+</record_update>

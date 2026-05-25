@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-14 10:29:47</sys_created_on>
+        <sys_id>31aaa870939003107a30ba0e1dba10c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_nycd3_eoc_psds_eoc_service_case.x_nycd3_eoc_psds.eoc_service_case_user</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_security_acl display_value="x_nycd3_eoc_psds_eoc_service_case">a9aaa870939003107a30ba0e1dba10bc</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_31aaa870939003107a30ba0e1dba10c5</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-14 10:29:47</sys_updated_on>
+        <sys_user_role display_value="x_nycd3_eoc_psds.eoc_service_case_user" name="x_nycd3_eoc_psds.eoc_service_case_user">a1aae470939003107a30ba0e1dba1033</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

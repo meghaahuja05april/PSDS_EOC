@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="EOC Service Case" language="en" table="x_nycd3_eoc_psds_eoc_service_case">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>EOC Service Case</label>
+            <language>en</language>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <plural>EOC Service Cases</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-14 10:29:48</sys_created_on>
+            <sys_id>b5aae870939003107a30ba0e1dba1022</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>EOC Service Case</sys_name>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_documentation_x_nycd3_eoc_psds_eoc_service_case__en</sys_update_name>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-14 10:29:48</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
