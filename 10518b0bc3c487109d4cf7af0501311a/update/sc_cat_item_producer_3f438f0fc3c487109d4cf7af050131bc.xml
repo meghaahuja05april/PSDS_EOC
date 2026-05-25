@@ -7,7 +7,6 @@
         <billable>false</billable>
         <can_cancel>false</can_cancel>
         <category display_value="Constituent Services">f4a76809776b41109b1abfa64b5a99c0</category>
-        <cc_render_type/>
         <checked_out/>
         <cost>0</cost>
         <custom_cart/>
@@ -48,7 +47,7 @@
         <omit_price>false</omit_price>
         <order>0</order>
         <ordered_item_link/>
-        <owner display_value="Harshini Jasti">d8f21b2fc38f7690e4e0b90ad00131a8</owner>
+        <owner display_value="harshini jasti">2a11c6351bec1d502fa9c880604bcb6a</owner>
         <picture/>
         <post_insert_script/>
         <preview>JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_view.do?v=1&amp;sysparm_id=3f438f0fc3c487109d4cf7af050131bc&amp;sysparm_preview=true", "summary");</preview>
@@ -86,6 +85,15 @@
         <template/>
         <template_manager_roles/>
         <type>item</type>
+        <use_sc_layout>true</use_sc_layout>
+        <vendor/>
+        <version>17</version>
+        <view/>
+        <visible_bundle>true</visible_bundle>
+        <visible_guide>true</visible_guide>
+        <visible_standalone>true</visible_standalone>
+        <workflow/>
+        <cc_render_type/>
         <u_catalog_item_description/>
         <u_iscustomform>false</u_iscustomform>
         <u_personas/>
@@ -100,14 +108,6 @@
         <u_visible_to_externals>false</u_visible_to_externals>
         <u_visible_to_school_staff>false</u_visible_to_school_staff>
         <u_visible_to_support_staff>false</u_visible_to_support_staff>
-        <use_sc_layout>true</use_sc_layout>
-        <vendor/>
-        <version>17</version>
-        <view/>
-        <visible_bundle>true</visible_bundle>
-        <visible_guide>true</visible_guide>
-        <visible_standalone>true</visible_standalone>
-        <workflow/>
     </sc_cat_item_producer>
     <sys_translated_text action="delete_multiple" query="documentkey=3f438f0fc3c487109d4cf7af050131bc"/>
     <fx_price action="delete_multiple" query="id=3f438f0fc3c487109d4cf7af050131bc"/>

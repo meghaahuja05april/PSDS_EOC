@@ -5,7 +5,6 @@
         <availability>on_desktop</availability>
         <billable>false</billable>
         <category display_value="Constituent Services">f4a76809776b41109b1abfa64b5a99c0</category>
-        <cc_render_type/>
         <checked_out/>
         <content_type>dynamic</content_type>
         <cost>0</cost>
@@ -51,7 +50,7 @@
         <omit_price>false</omit_price>
         <order>0</order>
         <ordered_item_link/>
-        <owner display_value="Megha Ahuja">6fe224a41b5b2890a523a75a234bcb7b</owner>
+        <owner display_value="Megha Ahuja">7c07a7f5db5b1d103d2171c3e2961971</owner>
         <picture/>
         <preview>JavaScript: popupOpenStandard("/sp?sys_id=-1&amp;id=playbook&amp;table=x_nycd3_eoc_psds_eoc_service_case&amp;spa=1&amp;query=recordGeneratorId=2316b9dec35cc3505fff3df9050131c3&amp;playbookExperienceId=10e5f3f7c3508b903a00b951150131e8&amp;sysparm_preview=true", "summary");</preview>
         <price>0</price>
@@ -84,6 +83,15 @@
         <template/>
         <template_manager_roles/>
         <type>item</type>
+        <url/>
+        <use_sc_layout>true</use_sc_layout>
+        <vendor/>
+        <version>20</version>
+        <visible_bundle>true</visible_bundle>
+        <visible_guide>true</visible_guide>
+        <visible_standalone>true</visible_standalone>
+        <workflow/>
+        <cc_render_type/>
         <u_catalog_item_description/>
         <u_iscustomform>false</u_iscustomform>
         <u_personas/>
@@ -98,14 +106,6 @@
         <u_visible_to_externals>false</u_visible_to_externals>
         <u_visible_to_school_staff>false</u_visible_to_school_staff>
         <u_visible_to_support_staff>false</u_visible_to_support_staff>
-        <url/>
-        <use_sc_layout>true</use_sc_layout>
-        <vendor/>
-        <version>20</version>
-        <visible_bundle>true</visible_bundle>
-        <visible_guide>true</visible_guide>
-        <visible_standalone>true</visible_standalone>
-        <workflow/>
     </sc_cat_item_content>
     <sys_translated_text action="delete_multiple" query="documentkey=130a125ec35007505fff3df905013150"/>
     <sys_variable_value action="delete_multiple" query="document_key=130a125ec35007505fff3df905013150"/>
