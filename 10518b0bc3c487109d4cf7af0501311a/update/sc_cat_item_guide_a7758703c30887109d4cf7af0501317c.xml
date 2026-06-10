@@ -6,6 +6,7 @@
         <billable>false</billable>
         <cascade>true</cascade>
         <category/>
+        <cc_render_type/>
         <checked_out/>
         <cost>0</cost>
         <custom_cart/>
@@ -90,7 +91,6 @@
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
         <workflow/>
-        <cc_render_type/>
         <u_catalog_item_description/>
         <u_iscustomform>false</u_iscustomform>
         <u_personas/>

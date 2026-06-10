@@ -7,6 +7,7 @@
         <billable>false</billable>
         <can_cancel>false</can_cancel>
         <category display_value="Constituent Services">f4a76809776b41109b1abfa64b5a99c0</category>
+        <cc_render_type/>
         <checked_out/>
         <cost>0</cost>
         <custom_cart/>
@@ -93,7 +94,6 @@
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
         <workflow/>
-        <cc_render_type/>
         <u_catalog_item_description/>
         <u_iscustomform>false</u_iscustomform>
         <u_personas/>
