@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_case_type_selection">
+    <sn_case_type_selection action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <case_type display_value="x_nycd3_eoc_psds_eoc_service_case">8ace613c93940310ce3abc1a6aba10ca</case_type>
+        <description/>
+        <id>eoc_service_definition</id>
+        <image/>
+        <name>EOC Service definition</name>
+        <order>100</order>
+        <playbook_record_generator display_value="x_nycd3_eoc_psds_eoc_service_case">2316b9dec35cc3505fff3df9050131c3</playbook_record_generator>
+        <service_organizations_offering_service>all_service_organizations</service_organizations_offering_service>
+        <service_type>3</service_type>
+        <sys_class_name>sn_case_type_selection</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-06-10 16:03:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5c785f07c3114b103a00b951150131ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EOC Service definition</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sn_case_type_selection_5c785f07c3114b103a00b951150131ec</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-06-10 16:03:25</sys_updated_on>
+        <table>x_nycd3_eoc_psds_eoc_service_case</table>
+        <template/>
+        <use_service_catalog_item>false</use_service_catalog_item>
+    </sn_case_type_selection>
+</record_update>
