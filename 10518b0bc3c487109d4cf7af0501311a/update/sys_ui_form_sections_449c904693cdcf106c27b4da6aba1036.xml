@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="449c904693cdcf106c27b4da6aba1036" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>megha.ahuja@nagarro.com</sys_created_by>
+            <sys_created_on>2026-05-25 13:27:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>889c904693cdcf106c27b4da6aba1037</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">449c904693cdcf106c27b4da6aba1036</sys_ui_form>
+            <sys_ui_section caption="Closure Information" display_value="Closure Information" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">120d21b893940310ce3abc1a6aba1011</sys_ui_section>
+            <sys_updated_by>megha.ahuja@nagarro.com</sys_updated_by>
+            <sys_updated_on>2026-05-25 13:27:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>megha.ahuja@nagarro.com</sys_created_by>
+            <sys_created_on>2026-05-25 13:27:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>409c904693cdcf106c27b4da6aba1039</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">449c904693cdcf106c27b4da6aba1036</sys_ui_form>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">120d21b893940310ce3abc1a6aba102e</sys_ui_section>
+            <sys_updated_by>megha.ahuja@nagarro.com</sys_updated_by>
+            <sys_updated_on>2026-05-25 13:27:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>megha.ahuja@nagarro.com</sys_created_by>
+            <sys_created_on>2026-05-25 13:27:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1c9c904693cdcf106c27b4da6aba10d8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">449c904693cdcf106c27b4da6aba1036</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">560ded7893940310ce3abc1a6aba10dc</sys_ui_section>
+            <sys_updated_by>megha.ahuja@nagarro.com</sys_updated_by>
+            <sys_updated_on>2026-05-25 13:27:45</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>megha.ahuja@nagarro.com</sys_created_by>
+            <sys_created_on>2026-05-25 13:27:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6c9cd04693cdcf106c27b4da6aba106c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">449c904693cdcf106c27b4da6aba1036</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="Default view">d60d21b893940310ce3abc1a6aba1025</sys_ui_section>
+            <sys_updated_by>megha.ahuja@nagarro.com</sys_updated_by>
+            <sys_updated_on>2026-05-25 13:27:46</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>megha.ahuja@nagarro.com</sys_created_by>
+            <sys_created_on>2026-05-25 13:27:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>449c904693cdcf106c27b4da6aba1036</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Default view</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_ui_form_sections_449c904693cdcf106c27b4da6aba1036</sys_update_name>
+            <sys_updated_by>megha.ahuja@nagarro.com</sys_updated_by>
+            <sys_updated_on>2026-05-25 13:27:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

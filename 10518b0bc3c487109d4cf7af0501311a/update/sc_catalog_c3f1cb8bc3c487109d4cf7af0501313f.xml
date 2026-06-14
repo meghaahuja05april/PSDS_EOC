@@ -22,8 +22,6 @@
         <sys_updated_by>harshini.jasti@nagarro.com</sys_updated_by>
         <sys_updated_on>2026-04-09 11:01:44</sys_updated_on>
         <title>EOC PSDS Catalog</title>
-        <u_department/>
-        <u_role/>
     </sc_catalog>
     <sys_translated_text action="delete_multiple" query="documentkey=c3f1cb8bc3c487109d4cf7af0501313f"/>
 </record_update>

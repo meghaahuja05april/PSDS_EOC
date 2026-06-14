@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
         <federated_id>uDsSh4zjwVpmD16P+rlxaR4JoPdmAY31NZ7/NxnJPVg=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>

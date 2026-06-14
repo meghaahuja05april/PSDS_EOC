@@ -5,7 +5,7 @@
         <description/>
         <name>EOC PSDS</name>
         <role_names>x_nycd3_eoc.user</role_names>
-        <roles name="x_nycd3_eoc.user">85445d6ac3c803105fff3df9050131b5</roles>
+        <roles>85445d6ac3c803105fff3df9050131b5</roles>
         <sys_class_name>sys_ux_applicability</sys_class_name>
         <sys_created_by>Megha.Ahuja</sys_created_by>
         <sys_created_on>2026-04-28 11:14:42</sys_created_on>

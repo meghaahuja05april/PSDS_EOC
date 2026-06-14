@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="operational_impact" table="x_nycd3_eoc_psds_eoc_service_case">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation/>
         <choice>1</choice>
@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>Megha.Ahuja</sys_created_by>
         <sys_created_on>2026-05-01 09:45:08</sys_created_on>
-        <sys_id>61738c1e93a8cf50ce3abc1a6aba1076</sys_id>
         <sys_name>Operational Impact</sys_name>
         <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
         <sys_policy/>

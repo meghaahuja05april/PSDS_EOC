@@ -91,20 +91,6 @@
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
         <workflow/>
-        <u_catalog_item_description/>
-        <u_iscustomform>false</u_iscustomform>
-        <u_personas/>
-        <u_portal_access_control/>
-        <u_request_type/>
-        <u_specifics_name/>
-        <u_technology_app/>
-        <u_technology_app_required>false</u_technology_app_required>
-        <u_technology_type/>
-        <u_technology_type_required>false</u_technology_type_required>
-        <u_visible_in_customer_portal>false</u_visible_in_customer_portal>
-        <u_visible_to_externals>false</u_visible_to_externals>
-        <u_visible_to_school_staff>false</u_visible_to_school_staff>
-        <u_visible_to_support_staff>false</u_visible_to_support_staff>
     </sc_cat_item_guide>
     <sys_translated_text action="delete_multiple" query="documentkey=a7758703c30887109d4cf7af0501317c"/>
     <fx_price action="delete_multiple" query="id=a7758703c30887109d4cf7af0501317c"/>

@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>Megha.Ahuja</sys_created_by>
             <sys_created_on>2026-04-21 08:25:22</sys_created_on>
-            <sys_id>df41108bc39c4b505fff3df90501311a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>activation_level</sys_name>
             <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
@@ -30,12 +29,9 @@
             <sys_created_on>2026-04-21 08:25:22</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>5741108bc39c4b505fff3df90501311a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>Megha.Ahuja</sys_updated_by>
             <sys_updated_on>2026-04-21 08:25:22</sys_updated_on>
-            <u_department/>
-            <u_role/>
             <value>1</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -52,12 +48,9 @@
             <sys_created_on>2026-04-21 08:25:22</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>1341108bc39c4b505fff3df905013138</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>Megha.Ahuja</sys_updated_by>
             <sys_updated_on>2026-04-21 08:25:22</sys_updated_on>
-            <u_department/>
-            <u_role/>
             <value>2</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -74,12 +67,9 @@
             <sys_created_on>2026-04-21 08:25:22</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>5341108bc39c4b505fff3df905013161</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>Megha.Ahuja</sys_updated_by>
             <sys_updated_on>2026-04-21 08:25:22</sys_updated_on>
-            <u_department/>
-            <u_role/>
             <value>3</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -96,12 +86,9 @@
             <sys_created_on>2026-04-21 08:25:22</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>db41108bc39c4b505fff3df90501317d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>Megha.Ahuja</sys_updated_by>
             <sys_updated_on>2026-04-21 08:25:22</sys_updated_on>
-            <u_department/>
-            <u_role/>
             <value>4</value>
         </sys_choice>
     </sys_choice>

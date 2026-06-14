@@ -92,79 +92,9 @@
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
         <workflow/>
-        <u_catalog_item_description/>
-        <u_iscustomform>false</u_iscustomform>
-        <u_personas/>
-        <u_portal_access_control/>
-        <u_request_type/>
-        <u_specifics_name/>
-        <u_technology_app/>
-        <u_technology_app_required>false</u_technology_app_required>
-        <u_technology_type/>
-        <u_technology_type_required>false</u_technology_type_required>
-        <u_visible_in_customer_portal>false</u_visible_in_customer_portal>
-        <u_visible_to_externals>false</u_visible_to_externals>
-        <u_visible_to_school_staff>false</u_visible_to_school_staff>
-        <u_visible_to_support_staff>false</u_visible_to_support_staff>
     </sc_cat_item_content>
     <sys_translated_text action="delete_multiple" query="documentkey=130a125ec35007505fff3df905013150"/>
     <sys_variable_value action="delete_multiple" query="document_key=130a125ec35007505fff3df905013150"/>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sc_cat_item_content</document>
-        <document_key>130a125ec35007505fff3df905013150</document_key>
-        <order>200</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>Megha.Ahuja</sys_created_by>
-        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
-        <sys_id>a34a565ec35007505fff3df905013198</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>Megha.Ahuja</sys_updated_by>
-        <sys_updated_on>2026-04-19 10:28:30</sys_updated_on>
-        <value>-1</value>
-        <variable display_value="Record ID">d05e639d439a3110f6669c7385b8f2f4</variable>
-    </sys_variable_value>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sc_cat_item_content</document>
-        <document_key>130a125ec35007505fff3df905013150</document_key>
-        <order>300</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>Megha.Ahuja</sys_created_by>
-        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
-        <sys_id>eb4a565ec35007505fff3df905013199</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_updated_by>Megha.Ahuja</sys_updated_by>
-        <sys_updated_on>2026-04-24 09:34:01</sys_updated_on>
-        <value>10e5f3f7c3508b903a00b951150131e8</value>
-        <variable display_value="Playbook Experience">6267a75443923110f6669c7385b8f260</variable>
-    </sys_variable_value>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sc_cat_item_content</document>
-        <document_key>130a125ec35007505fff3df905013150</document_key>
-        <order>500</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>Megha.Ahuja</sys_created_by>
-        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
-        <sys_id>634a565ec35007505fff3df905013199</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>Megha.Ahuja</sys_updated_by>
-        <sys_updated_on>2026-04-19 10:28:30</sys_updated_on>
-        <value/>
-        <variable display_value="Portal Page">5831d86a43da3110f6669c7385b8f27e</variable>
-    </sys_variable_value>
-    <sys_variable_value action="INSERT_OR_UPDATE">
-        <document>sc_cat_item_content</document>
-        <document_key>130a125ec35007505fff3df905013150</document_key>
-        <order>600</order>
-        <sys_class_name>sys_variable_value</sys_class_name>
-        <sys_created_by>Megha.Ahuja</sys_created_by>
-        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
-        <sys_id>a74a565ec35007505fff3df905013199</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>Megha.Ahuja</sys_updated_by>
-        <sys_updated_on>2026-04-19 10:28:30</sys_updated_on>
-        <value/>
-        <variable display_value="Title">179a2c34430b7110f6669c7385b8f259</variable>
-    </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sc_cat_item_content</document>
         <document_key>130a125ec35007505fff3df905013150</document_key>
@@ -192,6 +122,62 @@
         <sys_updated_on>2026-04-19 10:30:37</sys_updated_on>
         <value>2316b9dec35cc3505fff3df9050131c3</value>
         <variable display_value="Playbook Experience Record Generator">2cb76f5443923110f6669c7385b8f249</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sc_cat_item_content</document>
+        <document_key>130a125ec35007505fff3df905013150</document_key>
+        <order>500</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
+        <sys_id>634a565ec35007505fff3df905013199</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-19 10:28:30</sys_updated_on>
+        <value/>
+        <variable display_value="Portal Page">5831d86a43da3110f6669c7385b8f27e</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sc_cat_item_content</document>
+        <document_key>130a125ec35007505fff3df905013150</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
+        <sys_id>a34a565ec35007505fff3df905013198</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-19 10:28:30</sys_updated_on>
+        <value>-1</value>
+        <variable display_value="Record ID">d05e639d439a3110f6669c7385b8f2f4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sc_cat_item_content</document>
+        <document_key>130a125ec35007505fff3df905013150</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
+        <sys_id>a74a565ec35007505fff3df905013199</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-19 10:28:30</sys_updated_on>
+        <value/>
+        <variable display_value="Title">179a2c34430b7110f6669c7385b8f259</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sc_cat_item_content</document>
+        <document_key>130a125ec35007505fff3df905013150</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-19 10:28:30</sys_created_on>
+        <sys_id>eb4a565ec35007505fff3df905013199</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-04-24 09:34:01</sys_updated_on>
+        <value>10e5f3f7c3508b903a00b951150131e8</value>
+        <variable display_value="Playbook Experience">6267a75443923110f6669c7385b8f260</variable>
     </sys_variable_value>
     <fx_price action="delete_multiple" query="id=130a125ec35007505fff3df905013150"/>
     <fx_price action="INSERT_OR_UPDATE">

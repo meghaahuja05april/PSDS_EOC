@@ -70,7 +70,7 @@
         <table>x_nycd3_eoc_psds_eoc_service_case</table>
         <tooltip/>
         <ui_component display_value="now-playbook-experience">9d0bc73916d784d8692b89e9553124dc</ui_component>
-        <view display_value="Workspace" name="workspace">5e1e28271b242010179297da234bcb81</view>
+        <view display_value="Workspace" name="workspace">ccaec0c9dbf20010c9dcf71fbf96191a</view>
         <workspace/>
         <write_access>false</write_access>
     </sys_declarative_action_assignment>
