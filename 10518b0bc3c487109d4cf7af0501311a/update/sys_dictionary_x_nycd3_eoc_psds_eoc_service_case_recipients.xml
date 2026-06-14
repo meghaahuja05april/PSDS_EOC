@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>Megha.Ahuja</sys_created_by>
         <sys_created_on>2026-05-01 09:10:38</sys_created_on>
-        <sys_id>489b3b8e9328cf50ce3abc1a6aba109b</sys_id>
         <sys_name>Recipients</sys_name>
         <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
         <sys_policy/>

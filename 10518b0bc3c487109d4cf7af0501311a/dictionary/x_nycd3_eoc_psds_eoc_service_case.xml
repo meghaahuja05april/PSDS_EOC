@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="562a6c30939003107a30ba0e1dba1056" extends="sn_gsm_government_service_case" label="EOC Service Case" max_length="40" name="x_nycd3_eoc_psds_eoc_service_case" type="collection">
+        <element label="LocatATBuild ID" max_length="1024" name="locatatbuild_id" reference="cmn_location" type="glide_list"/>
+        <element label="Recipients" max_length="1024" name="recipients" reference="u_eoc_edudirectory" type="glide_list"/>
+        <element label="Possible Press Involvement" max_length="40" name="possible_press_involvement" type="boolean"/>
+        <element choice="1" label="Operational Impact" max_length="40" name="operational_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Classroom relocation" sequence="1" value="classroom_relocation"/>
+                <element inactive_on_update="false" label="Minimal" sequence="0" value="minimal"/>
+                <element inactive_on_update="false" label="Other" sequence="2" value="other"/>
+            </choice>
+        </element>
+        <element choice="1" label="Evacuation or relocation" max_length="40" name="evacuation_or_relocation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Relocation" sequence="2" value="relocation"/>
+                <element inactive_on_update="false" label="Partial Evacuation" sequence="0" value="partial_evacuation"/>
+                <element inactive_on_update="false" label="Full Evacuation" sequence="1" value="full_evacuation"/>
+            </choice>
+        </element>
+        <element label="311 Ticket" max_length="40" name="u_311_ticket" type="boolean"/>
+        <element label="OORS Control Number" max_length="40" name="oors_control_number" type="string"/>
+        <element choice="1" label="Activation level" max_length="40" name="activation_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Level 1 (Low)" sequence="1" value="2"/>
+                <element inactive_on_update="false" label="Level 2 (Medium)" sequence="2" value="3"/>
+                <element inactive_on_update="false" label="Level 0 (Not an Emergency)" sequence="0" value="1"/>
+                <element inactive_on_update="false" label="Level 3 (High)" sequence="3" value="4"/>
+            </choice>
+        </element>
+    </element>
+</database>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom">
+    <sc_cat_item_user_criteria_no_mtom action="DELETE">
+        <sc_cat_item display_value="Create EOC Service Case">130a125ec35007505fff3df905013150</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-17 10:07:42</sys_created_on>
+        <sys_id>ff02265793708310ce3abc1a6aba102c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create EOC Service Case.SNC External</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_ff02265793708310ce3abc1a6aba102c</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-17 10:07:42</sys_updated_on>
+        <user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria>
+    </sc_cat_item_user_criteria_no_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</application>
+        <file_path/>
+        <instance_id>a8f8a4afdbac2010413450b6f4961965</instance_id>
+        <instance_name>nycdoedev1</instance_name>
+        <name>sc_cat_item_user_criteria_no_mtom_ff02265793708310ce3abc1a6aba102c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom"><sc_cat_item_user_criteria_no_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="Create EOC Service Case">130a125ec35007505fff3df905013150</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-05-17 10:07:42</sys_created_on><sys_id>ff02265793708310ce3abc1a6aba102c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Create EOC Service Case.SNC External</sys_name><sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package><sys_policy/><sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope><sys_update_name>sc_cat_item_user_criteria_no_mtom_ff02265793708310ce3abc1a6aba102c</sys_update_name><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-05-17 10:07:42</sys_updated_on><user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria></sc_cat_item_user_criteria_no_mtom></record_update>]]></payload>
+        <payload_hash>-187292015</payload_hash>
+        <record_name>Create EOC Service Case.SNC External</record_name>
+        <reverted_from/>
+        <source>7618d903833003108fca53ffeeaad3d4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2026-05-16 10:06:06</sys_created_on>
+        <sys_id>e612665793708310ce3abc1a6aba104e</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19e304012b00000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Catalog Item Not Available for</type>
+        <update_guid>a61266574e708310e2970c7bb337e14e</update_guid>
+        <update_guid_history>a61266574e708310e2970c7bb337e14e:-187292015</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Create EOC Service Case.SNC External">a212665793708310ce3abc1a6aba104f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-17 10:07:53</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_no_mtom">sc_cat_item_user_criteria_no_mtom</sys_db_object>
+        <sys_id>1ad3bd0b8ee44af6876c0cfb595b3c84</sys_id>
+        <sys_metadata>ff02265793708310ce3abc1a6aba102c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create EOC Service Case.SNC External</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_scope_delete display_value="">03f0c8742b0d494ebe6fb72d5ae52224</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_ff02265793708310ce3abc1a6aba102c</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_no_mtom_ff02265793708310ce3abc1a6aba102c">e612665793708310ce3abc1a6aba104e</sys_update_version>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-17 10:07:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

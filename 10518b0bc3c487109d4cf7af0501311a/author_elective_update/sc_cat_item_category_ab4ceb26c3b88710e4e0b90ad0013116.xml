@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Create EOC Service Case">130a125ec35007505fff3df905013150</sc_cat_item>
+        <sc_category display_value="EOC Constituent Services">a8ebe326c3b88710e4e0b90ad001310d</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-15 07:36:38</sys_created_on>
+        <sys_id>ab4ceb26c3b88710e4e0b90ad0013116</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EOC Constituent Services.Create EOC Service Case</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_update_name>sc_cat_item_category_ab4ceb26c3b88710e4e0b90ad0013116</sys_update_name>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-15 07:36:38</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</application>
+        <file_path/>
+        <instance_id>a8f8a4afdbac2010413450b6f4961965</instance_id>
+        <instance_name>nycdoedev1</instance_name>
+        <name>sc_cat_item_category_ab4ceb26c3b88710e4e0b90ad0013116</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Create EOC Service Case">130a125ec35007505fff3df905013150</sc_cat_item><sc_category display_value="EOC Constituent Services">a8ebe326c3b88710e4e0b90ad001310d</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-05-15 07:36:38</sys_created_on><sys_id>ab4ceb26c3b88710e4e0b90ad0013116</sys_id><sys_mod_count>0</sys_mod_count><sys_name>EOC Constituent Services.Create EOC Service Case</sys_name><sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package><sys_policy/><sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope><sys_update_name>sc_cat_item_category_ab4ceb26c3b88710e4e0b90ad0013116</sys_update_name><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-05-15 07:36:38</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>-831771408</payload_hash>
+        <record_name>EOC Constituent Services.Create EOC Service Case</record_name>
+        <reverted_from/>
+        <source>d3c13a1d939847107a30ba0e1dba1074</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-15 07:36:38</sys_created_on>
+        <sys_id>eb4ceb26c3b88710e4e0b90ad00131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e2a90e18d0000001</sys_recorded_at>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-15 07:36:38</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>6b4ceb264cb8871008901085b1a895cd</update_guid>
+        <update_guid_history>6b4ceb264cb8871008901085b1a895cd:-831771408</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="EOC Constituent Services.Create EOC Service Case">9969390c930d8710ce3abc1a6aba10a4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-19 15:05:29</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>07b5ec190d6a41388606ffd4364f8a40</sys_id>
+        <sys_metadata>ab4ceb26c3b88710e4e0b90ad0013116</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EOC Constituent Services.Create EOC Service Case</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_scope_delete display_value="">03f0c8742b0d494ebe6fb72d5ae52224</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_ab4ceb26c3b88710e4e0b90ad0013116</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_ab4ceb26c3b88710e4e0b90ad0013116">eb4ceb26c3b88710e4e0b90ad00131ce</sys_update_version>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-19 15:05:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

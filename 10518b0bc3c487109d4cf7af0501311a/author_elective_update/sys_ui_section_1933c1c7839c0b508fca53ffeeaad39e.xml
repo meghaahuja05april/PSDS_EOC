@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Notes" section_id="1933c1c7839c0b508fca53ffeeaad39e" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3" view="EOC_Service_Case">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>watch_list</element>
+            <position>0</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>d533c1c7839c0b508fca53ffeeaad3e4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>5133c1c7839c0b508fca53ffeeaad3e5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes_list</element>
+            <position>2</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>d933c1c7839c0b508fca53ffeeaad3e5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>3</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>5533c1c7839c0b508fca53ffeeaad3e6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>4</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>dd33c1c7839c0b508fca53ffeeaad3e6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>5</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>5933c1c7839c0b508fca53ffeeaad3e7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>activity.xml</element>
+            <position>6</position>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_id>d133c1c7839c0b508fca53ffeeaad3e8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Notes</caption>
+            <header>false</header>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1933c1c7839c0b508fca53ffeeaad39e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_ui_section_1933c1c7839c0b508fca53ffeeaad39e</sys_update_name>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-04-21 12:03:24</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="EOC Service Case" name="EOC_Service_Case">c933c1c7839c0b508fca53ffeeaad395</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</application>
+        <file_path/>
+        <instance_id>a8f8a4afdbac2010413450b6f4961965</instance_id>
+        <instance_name>nycdoedev1</instance_name>
+        <name>sys_ui_section_1933c1c7839c0b508fca53ffeeaad39e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Notes" section_id="1933c1c7839c0b508fca53ffeeaad39e" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3" view="EOC_Service_Case"><sys_ui_element action="INSERT_OR_UPDATE"><element>watch_list</element><position>0</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>d533c1c7839c0b508fca53ffeeaad3e4</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>5133c1c7839c0b508fca53ffeeaad3e5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>work_notes_list</element><position>2</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>d933c1c7839c0b508fca53ffeeaad3e5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.end_split</element><position>3</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>5533c1c7839c0b508fca53ffeeaad3e6</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type>.end_split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>comments</element><position>4</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>dd33c1c7839c0b508fca53ffeeaad3e6</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>work_notes</element><position>5</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>5933c1c7839c0b508fca53ffeeaad3e7</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>activity.xml</element><position>6</position><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_id>d133c1c7839c0b508fca53ffeeaad3e8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter><sys_ui_section caption="Notes" display_value="Notes" name="x_nycd3_eoc_psds_eoc_service_case" sys_domain="global" view="c933c1c7839c0b508fca53ffeeaad395">1933c1c7839c0b508fca53ffeeaad39e</sys_ui_section><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><type>formatter</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Notes</caption><header>false</header><name>x_nycd3_eoc_psds_eoc_service_case</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-04-21 12:03:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1933c1c7839c0b508fca53ffeeaad39e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name><sys_overrides/><sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package><sys_policy/><sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope><sys_update_name>sys_ui_section_1933c1c7839c0b508fca53ffeeaad39e</sys_update_name><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-04-21 12:03:24</sys_updated_on><sys_user/><title>false</title><view display_value="EOC Service Case" name="EOC_Service_Case">c933c1c7839c0b508fca53ffeeaad395</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>754712005</payload_hash>
+        <record_name>EOC Service Case</record_name>
+        <reverted_from/>
+        <source>d3c13a1d939847107a30ba0e1dba1074</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-04-21 12:03:24</sys_created_on>
+        <sys_id>553305c7839c0b508fca53ffeeaad311</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19dafec7e110000001</sys_recorded_at>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-25 13:50:37</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>593305c72a9c0b5016a9df6e2fb74510</update_guid>
+        <update_guid_history>593305c72a9c0b5016a9df6e2fb74510:754712005</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-17 08:25:31</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>1428258131f5474e946c10314115e304</sys_id>
+        <sys_metadata>1933c1c7839c0b508fca53ffeeaad39e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Notes</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_parent display_value="EOC Service Case">562a6c30939003107a30ba0e1dba1056</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_scope_delete display_value="">03f0c8742b0d494ebe6fb72d5ae52224</sys_scope_delete>
+        <sys_update_name>sys_ui_section_1933c1c7839c0b508fca53ffeeaad39e</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_1933c1c7839c0b508fca53ffeeaad39e">553305c7839c0b508fca53ffeeaad311</sys_update_version>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-17 08:25:31</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

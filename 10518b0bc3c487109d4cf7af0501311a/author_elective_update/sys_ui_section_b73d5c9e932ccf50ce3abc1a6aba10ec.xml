@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Site Information" section_id="b73d5c9e932ccf50ce3abc1a6aba10ec" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3" view="EOC_Record_Generator_UI_View">
+        <sys_ui_section action="DELETE">
+            <caption>Site Information</caption>
+            <header>false</header>
+            <name>x_nycd3_eoc_psds_eoc_service_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>Megha.Ahuja</sys_created_by>
+            <sys_created_on>2026-05-01 11:37:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b73d5c9e932ccf50ce3abc1a6aba10ec</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+            <sys_update_name>sys_ui_section_b73d5c9e932ccf50ce3abc1a6aba10ec</sys_update_name>
+            <sys_updated_by>Megha.Ahuja</sys_updated_by>
+            <sys_updated_on>2026-05-01 11:37:48</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="EOC_Record_Generator_UI_View" name="EOC_Record_Generator_UI_View">6b39cf8a93248f907a30ba0e1dba103b</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</application>
+        <file_path/>
+        <instance_id>a8f8a4afdbac2010413450b6f4961965</instance_id>
+        <instance_name>nycdoedev1</instance_name>
+        <name>sys_ui_section_b73d5c9e932ccf50ce3abc1a6aba10ec</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Site Information" section_id="b73d5c9e932ccf50ce3abc1a6aba10ec" sys_domain="global" table="x_nycd3_eoc_psds_eoc_service_case" version="3" view="EOC_Record_Generator_UI_View"><sys_ui_section action="INSERT_OR_UPDATE"><caption>Site Information</caption><header>false</header><name>x_nycd3_eoc_psds_eoc_service_case</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>Megha.Ahuja</sys_created_by><sys_created_on>2026-05-01 11:37:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b73d5c9e932ccf50ce3abc1a6aba10ec</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_nycd3_eoc_psds_eoc_service_case</sys_name><sys_overrides/><sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package><sys_policy/><sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope><sys_update_name>sys_ui_section_b73d5c9e932ccf50ce3abc1a6aba10ec</sys_update_name><sys_updated_by>Megha.Ahuja</sys_updated_by><sys_updated_on>2026-05-01 11:37:48</sys_updated_on><sys_user/><title>false</title><view display_value="EOC_Record_Generator_UI_View" name="EOC_Record_Generator_UI_View">6b39cf8a93248f907a30ba0e1dba103b</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-619434633</payload_hash>
+        <record_name>EOC Service Case</record_name>
+        <reverted_from/>
+        <source>d3c13a1d939847107a30ba0e1dba1074</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-01 14:51:30</sys_created_on>
+        <sys_id>599901d693200390ce3abc1a6aba10e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19de405fcaa0000001</sys_recorded_at>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-01 14:51:30</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>599901d64120039062e5fa8f765906e7</update_guid>
+        <update_guid_history>599901d64120039062e5fa8f765906e7:-619434633,387af0920feccf500975c1122d5ee204:-345997897,fed0a016ce6ccf50423825149be174bc:-78366348,3e30a4d2016ccf50dbefdd7932a714eb:1578882871,09ff10d28a6ccf50f6c011f38e762483:11333574,bf2e1c12776ccf503cc085de02f30ea1:295074058,0c4d9c9e8a2ccf50707f429b8f683e13:509261274</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Megha.Ahuja</sys_created_by>
+        <sys_created_on>2026-05-01 15:37:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>25db86a123c04520b1d664cafcf4b900</sys_id>
+        <sys_metadata>b73d5c9e932ccf50ce3abc1a6aba10ec</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Site Information</sys_name>
+        <sys_package display_value="EOC PSDS" source="x_nycd3_eoc_psds">10518b0bc3c487109d4cf7af0501311a</sys_package>
+        <sys_parent display_value="EOC Service Case">562a6c30939003107a30ba0e1dba1056</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="EOC PSDS">10518b0bc3c487109d4cf7af0501311a</sys_scope>
+        <sys_scope_delete display_value="">03f0c8742b0d494ebe6fb72d5ae52224</sys_scope_delete>
+        <sys_update_name>sys_ui_section_b73d5c9e932ccf50ce3abc1a6aba10ec</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_b73d5c9e932ccf50ce3abc1a6aba10ec">599901d693200390ce3abc1a6aba10e8</sys_update_version>
+        <sys_updated_by>Megha.Ahuja</sys_updated_by>
+        <sys_updated_on>2026-05-01 15:37:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
